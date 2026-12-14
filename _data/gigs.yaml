@@ -1,4 +1,24 @@
 gigs:
+- date: '2026-12-27'
+  band: DIMENSIONE BRAMA
+  location: Cappella Orsini
+  city: Roma
+  state: RM
+- date: '2026-12-20'
+  band: DIMENSIONE BRAMA
+  location: Zalib
+  city: Roma
+  state: RM
+- date: '2026-11-28'
+  band: DIMENSIONE BRAMA
+  location: Museo Macro
+  city: Roma
+  state: RM
+- date: '2026-10-22'
+  band: DIMENSIONE BRAMA
+  location: Cappella Orsini
+  city: Roma
+  state: RM
 - date: '2026-05-28'
   band: DIMENSIONE BRAMA
   location: Apollo
